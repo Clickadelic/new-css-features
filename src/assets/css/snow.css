@@ -1,0 +1,68 @@
+:root {
+	--snow-color: #fff;
+}
+
+.snow-box {
+	position: relative;
+	width: 100vw;
+	height: 100vh;
+	overflow: hidden;
+	background: radial-gradient(circle, var(--snow-color) 1px, transparent 1px) #000;
+	background-size: 10px 10px;
+	animation: snow 10s linear infinite;
+}
+
+.snow-flake {
+	display: none;
+}
+
+@supports (left: random(0%, 100%)) and (opacity: random(0, 1, 1)) {
+	.snow-box {
+		background: #000;
+		animation: none;
+	}
+
+	.snow-flake {
+		position: absolute;
+		display: block;
+		top: 0;
+		left: random(0%, 100%);
+		width: random(2px, 7px);
+		aspect-ratio: 1;
+		background: var(--snow-color);
+		border-radius: 50%;
+		opacity: random(0, 1, 1);
+		animation: fall random(8s, 18s) linear random(-18s, 0s) infinite;
+	}
+}
+
+@keyframes fall {
+	from {
+		transform: translateY(-10px);
+	}
+	to {
+		transform: translateY(100vh);
+	}
+}
+
+@keyframes snow {
+	0% {
+		background-position: 0 0;
+	}
+	100% {
+		background-position: 0 100%;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.snow-box,
+	.snow-flake {
+		animation: none;
+	}
+
+	@supports (top: random(0%, 100%)) {
+		.snow-flake {
+			top: random(0%, 100%);
+		}
+	}
+}

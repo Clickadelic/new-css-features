@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>New CSS features demonstration</title>
+	<link rel="stylesheet" href="assets/css/style.css">
+	<link rel="stylesheet" href="assets/css/list-features.css">
+	<link rel="stylesheet" href="assets/css/progress.css">
+
+</head>
+
+<body>
+	<div class="container mx-auto">
+		<nav>
+			<ul class="flex items-center justify-center">
+				<li><a href="/snow">Snow</a></li>
+			</ul>
+		</nav>
+	</div>
+	<div class="container text-center my-4">
+		<h1 class="mb-1">Welcome to the New CSS Features Demonstration</h1>
+		<p>This is a demonstration of the latest CSS features using custom properties and modern layout
+			techniques.</p>
+		<hr class="my-2" />
+	</div>
+	<div class="container my-2">
+		<h2 class="mb-1">Different List Styles</h2>
+		<p>The list style now supports different patterns in order to use a variety of reoccurring symbols.</p>
+	</div>
+	<div class="container my-2">
+		<h3 class="mb-1">Cyclic symbols</h3>
+		<p class="mb-1">Give it a pattern, and it will repeat it in a cyclic manner, like this:</p>
+		<ul class="cyclic ml-1 mb-3">
+			<li>Item 1</li>
+			<li>Item 2</li>
+			<li>Item 3</li>
+			<li>Item 4</li>
+			<li>Item 5</li>
+			<li>Item 6</li>
+		</ul>
+		<h3 class="mb-1">Fixed symbols</h3>
+		<p>Give it a fixed symbol as a replacement for the standard list bullets or disc:</p>
+		<p class="mb-1">Note that it will only use the amount given in the css-rule.</p>
+		<ul class="fixed ml-1 mb-3">
+			<li>Item 1</li>
+			<li>Item 2</li>
+			<li>Item 3</li>
+			<li>Item 4</li>
+			<li>Item 5</li>
+			<li>Item 6</li>
+		</ul>
+		<h3 class="mb-1">Alphabetic symbols</h3>
+		<p>The alphabetic list style uses the given letters in order for the list items.</p>
+		<p class="mb-1">When the list items exceed the given letters, it will continue in the same order but add them up
+			as you can
+			see below:</p>
+		<ul class="alphabetic ml-1 mb-3">
+			<li>Item 1</li>
+			<li>Item 2</li>
+			<li>Item 3</li>
+			<li>Item 4</li>
+			<li>Item 5</li>
+			<li>Item 6</li>
+		</ul>
+		<h3 class="mb-1">Symbolic symbols</h3>
+		<p class="mb-1">The symbolic list style uses the given symbols in order for the list items.</p>
+		<ul class="symbolic ml-1 mb-3">
+			<li>Item 1</li>
+			<li>Item 2</li>
+			<li>Item 3</li>
+			<li>Item 4</li>
+			<li>Item 5</li>
+			<li>Item 6</li>
+		</ul>
+		<h3 class="mb-1">Numeric symbols</h3>
+		<p class="mb-1">The numeric list style uses numbers in order for the list items.</p>
+		<ul class="numeric ml-1 mb-3">
+			<li>Item 1</li>
+			<li>Item 2</li>
+			<li>Item 3</li>
+			<li>Item 4</li>
+			<li>Item 5</li>
+			<li>Item 6</li>
+		</ul>
+		<hr class="my-3">
+		<h3>Progress</h3>
+		<progress class="meter"></progress>
+	</div>
+</body>
+
+</html>

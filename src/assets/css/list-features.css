@@ -1,0 +1,19 @@
+.cyclic {
+	list-style: symbols(cyclic "★" "☆");
+}
+
+.fixed {
+	list-style: symbols(fixed "❤️" "❤️" "❤️");
+}
+
+.symbolic {
+	list-style: symbols(symbolic "✿" "✿" "✿");
+}
+
+.alphabetic {
+	list-style: symbols(alphabetic "A" "B" "C" "D");
+}
+
+.numeric {
+	list-style: symbols(numeric "1" "2" "3");
+}

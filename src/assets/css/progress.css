@@ -1,0 +1,8 @@
+.meter {
+	--p: progress(var(--value), 0, 100);
+}
+
+.fill {
+	width: calc(var(--p) * 100%);
+	background: hsl(calc(var(--p) * 120), 80%, 45%);
+}
